@@ -1,0 +1,42 @@
+{
+  "q1": {
+    "text": { "en": "Do you have fever?", "hi": "क्या आपको बुखार है?" },
+    "answers": { "yes": "q2", "no": "q3" }
+  },
+  "q2": {
+    "text": { "en": "Do you have cough too?", "hi": "क्या आपको खाँसी भी है?" },
+    "answers": { "yes": "flu", "no": "malaria" }
+  },
+  "q3": {
+    "text": { "en": "Do you want vaccine information?", "hi": "क्या आप वैक्सीन जानकारी चाहते हैं?" },
+    "answers": { "yes": "vaccine", "no": "healthy" }
+  },
+  "flu": {
+    "text": {
+      "en": "It may be flu. Rest, stay hydrated and consult doctor if severe.",
+      "hi": "यह फ्लू हो सकता है। आराम करें, तरल पदार्थ लें और जरुरत पर डॉक्टर से मिलें।"
+    },
+    "isFinal": true
+  },
+  "malaria": {
+    "text": {
+      "en": "Consider malaria testing and visit the clinic. Use mosquito net.",
+      "hi": "मलेरिया की जांच पर विचार करें और क्लिनिक जाएं। मच्छरदानी का इस्तेमाल करें।"
+    },
+    "isFinal": true
+  },
+  "vaccine": {
+    "text": {
+      "en": "Check local schedule at your nearest health center. Common vaccines: DPT, Polio, Measles.",
+      "hi": "स्थानीय स्वास्थ्य केंद्र पर कार्यक्रम देखें। सामान्य टीके: DPT, पॉलियो, खसरा।"
+    },
+    "isFinal": true
+  },
+  "healthy": {
+    "text": {
+      "en": "You seem okay. Maintain hygiene and balanced diet.",
+      "hi": "आप सामान्य दिखते हैं। स्वच्छता और संतुलित आहार बनाए रखें।"
+    },
+    "isFinal": true
+  }
+}
